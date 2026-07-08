@@ -1,0 +1,104 @@
+/* ================= GLOBAL ================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f7fb;
+}
+
+/* ================= HEADER ================= */
+
+header {
+  background: #2196f3;
+  color: white;
+  padding: 20px 50px;
+}
+
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 18px;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+  background: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)),
+    url("./assets/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero h2 {
+  font-size: 48px;
+}
+
+.hero p {
+  margin-top: 20px;
+  font-size: 20px;
+}
+
+/* ================= TRIP FORM ================= */
+
+.trip-form {
+  width: 500px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.15);
+}
+
+.trip-form h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.trip-form label {
+  display: block;
+  font-weight: bold;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+.trip-form input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.trip-form button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 12px;
+  background: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.trip-form button:hover {
+  background: #1976d2;
+}
